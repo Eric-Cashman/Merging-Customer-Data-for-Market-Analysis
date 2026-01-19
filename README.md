@@ -1,4 +1,4 @@
-# Merging-Customer-Data-for-Market-Analysis
+# Merging Customer Data for Market Analysis
 
 ## Problem Statement
 Merge two sorted customer ID arrays into `customerData1` **in-place**.
