@@ -1,0 +1,11 @@
+{
+  "name": "customer-data-merge",
+  "version": "1.0.0",
+  "description": "Merge sorted customer data arrays",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
